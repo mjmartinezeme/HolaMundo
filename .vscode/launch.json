@@ -6,6 +6,20 @@
     "configurations": [
         {
             "type": "java",
+            "name": "mascota",
+            "request": "launch",
+            "mainClass": "mascota",
+            "projectName": "MAJO_7d703d79"
+        },
+        {
+            "type": "java",
+            "name": "prueba",
+            "request": "launch",
+            "mainClass": "prueba",
+            "projectName": "MAJO_7d703d79"
+        },
+        {
+            "type": "java",
             "name": "CrearPDF",
             "request": "launch",
             "mainClass": "ED.CrearPDF",
